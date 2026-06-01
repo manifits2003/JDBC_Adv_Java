@@ -8,6 +8,7 @@ public class giveData {
 	public static void main(String[] args) {
 		try {
 			Class.forName("org.postgresql.Driver");
+			//manimNI
 			String url = "jdbc:postgresql://localhost:5432/Product_details?user=postgres&password=root";
 			Connection connection = DriverManager.getConnection(url);
 			String sql = "insert into employee values(?,?,?,?)";
